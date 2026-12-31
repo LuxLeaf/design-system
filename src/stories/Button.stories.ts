@@ -26,11 +26,8 @@ type Story = StoryObj<typeof meta>;
 
 // More on writing stories with args: https://storybook.js.org/docs/writing-stories/args
 export const Primary: Story = {
-  args: {
-    primary: true,
-    label: 'Button',
-  },
-};
+    args: { primary: true, label: 'Button', backgroundColor: '#ffd700' },
+  };
 
 export const Secondary: Story = {
   args: {
@@ -52,11 +49,8 @@ export const SecondaryOAuthButton: Story = {
 };
 
 export const Large: Story = {
-  args: {
-    size: 'large',
-    label: 'Button',
-  },
-};
+    args: { size: 'large', label: 'Button', backgroundColor: '#ffd700' },
+  };
 
 export const Small: Story = {
   args: {
