@@ -78,3 +78,42 @@ export const Flaky: Story = {
     });
   },
 };
+
+export const OneViewport: Story = {
+    args: { label: 'One Viewport' },
+    parameters: {
+      chromatic: {
+        modes: { '320px': { viewport: 320 } },
+      },
+    },
+  };
+
+  export const E2EStyleViewport: Story = {
+    args: { label: 'E2E Style Viewport' },
+    parameters: {
+      chromatic: {
+        modes: { w1280h800: { viewport: { width: 1280, height: 800 } } },
+      },
+    },
+  };
+
+export const SeveralViewports: Story = {
+    args: { label: 'Several Viewports' },
+    parameters: {
+      chromatic: {
+        modes: {
+          '320px': { viewport: 320 },
+          '1280px': { viewport: 1280 },
+        },
+      },
+    },
+  };
+
+  export const NamedMode: Story = {
+    args: { label: 'Named Mode' },
+    parameters: {
+      chromatic: {
+        modes: { Mobile: { viewport: 320 } },
+      },
+    },
+  };
